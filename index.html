@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Registration page for TechnoVerse 2026 — the annual national-level technical and cultural fest." />
+  <title>TechnoVerse 2026 — Event Registration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #f4f6fb;
+    }
+
+    .container {
+      width: min(960px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(120deg, #1e3a8a, #6d28d9);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: .4rem;
+    }
+
+    header p {
+      opacity: .9;
+    }
+
+    nav {
+      background: #1e293b;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav a {
+      display: block;
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: .9rem 1.4rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      background: #334155;
+      color: #fff;
+    }
+
+    main {
+      padding: 2rem 0;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.6rem;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    }
+
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: .8rem;
+      border-left: 5px solid #6d28d9;
+      padding-left: .6rem;
+    }
+
+    .event-banner {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    figcaption {
+      text-align: center;
+      font-size: .85rem;
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    ul.activities {
+      padding-left: 1.4rem;
+    }
+
+    ul.activities li {
+      margin-bottom: .4rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .95rem;
+    }
+
+    caption {
+      font-weight: bold;
+      padding: .5rem;
+      color: #555;
+    }
+
+    th {
+      background: #1e3a8a;
+      color: #fff;
+      padding: .7rem;
+      text-align: left;
+    }
+
+    td {
+      padding: .6rem .7rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-row {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-row.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 600;
+      margin-bottom: .3rem;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: .6rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #6d28d9;
+      border-color: #6d28d9;
+    }
+
+    fieldset {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: .8rem 1rem;
+    }
+
+    fieldset label {
+      font-weight: normal;
+      margin-right: 1rem;
+    }
+
+    .buttons {
+      display: flex;
+      gap: .8rem;
+      margin-top: 1rem;
+    }
+
+    .buttons button {
+      padding: .7rem 1.6rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .buttons [type="submit"] {
+      background: #1e3a8a;
+      color: #fff;
+    }
+
+    .buttons [type="reset"] {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+
+    .buttons button:hover {
+      opacity: .85;
+    }
+
+    footer {
+      background: #1e293b;
+      color: #94a3b8;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TechnoVerse 2026</h1>
+    <p>The Annual National-Level Technical &amp; Cultural Fest of Sunrise Institute of Technology</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Event</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#registration">Registration</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="home">
+      <figure>
+        <img class="event-banner" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=900&q=80"
+          alt="Students cheering at a college fest main stage" width="900" height="450" />
+        <figcaption>TechnoVerse 2026 — three days of code, culture and creativity</figcaption>
+      </figure>
+    </section>
+
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        <strong>TechnoVerse 2026</strong> is our flagship three-day fest, bringing together
+        students from colleges across the country. The event blends technical
+        competitions, hands-on workshops and cultural performances — with a total
+        prize pool of <strong>₹1,00,000</strong>. Participation certificates will be
+        issued to all registered students.
+      </p>
+    </section>
+
+    <section>
+      <h2>Activities &amp; Events Included</h2>
+      <ul class="activities">
+        <li>Hackathon — <em>CodeStorm 24h</em></li>
+        <li>Technical Paper Presentation</li>
+        <li>Robotics &amp; Drone Racing Workshop</li>
+        <li>Web &amp; App Design Contest</li>
+        <li>Group Dance and Battle of Bands</li>
+        <li>Treasure Hunt &amp; Gaming Arena</li>
+        <li>Closing Ceremony and Prize Distribution</li>
+      </ul>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <table>
+        <caption>Schedule: 12 – 14 February 2026</caption>
+        <thead>
+          <tr>
+            <th scope="col">Event Name</th>
+            <th scope="col">Date</th>
+            <th scope="col">Time</th>
+            <th scope="col">Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Inauguration Ceremony</td>
+            <td><time datetime="2026-02-12">12 Feb 2026</time></td>
+            <td><time datetime="09:00">9:00 AM</time></td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Hackathon — CodeStorm</td>
+            <td><time datetime="2026-02-12">12 Feb 2026</time></td>
+            <td><time datetime="10:00">10:00 AM – 10:00 AM (next day)</time></td>
+            <td>Computer Centre, Lab 1–4</td>
+          </tr>
+          <tr>
+            <td>Paper Presentation</td>
+            <td><time datetime="2026-02-13">13 Feb 2026</time></td>
+            <td><time datetime="10:00">10:00 AM</time></td>
+            <td>Seminar Hall B</td>
+          </tr>
+          <tr>
+            <td>Robotics &amp; Drone Workshop</td>
+            <td><time datetime="2026-02-13">13 Feb 2026</time></td>
+            <td><time datetime="14:00">2:00 PM</time></td>
+            <td>Mechanical Workshop</td>
+          </tr>
+          <tr>
+            <td>Group Dance &amp; Battle of Bands</td>
+            <td><time datetime="2026-02-13">13 Feb 2026</time></td>
+            <td><time datetime="18:00">6:00 PM</time></td>
+            <td>Open Air Theatre</td>
+          </tr>
+          <tr>
+            <td>Design Contest &amp; Gaming Arena</td>
+            <td><time datetime="2026-02-14">14 Feb 2026</time></td>
+            <td><time datetime="09:30">9:30 AM</time></td>
+            <td>Block C, Rooms 201–206</td>
+          </tr>
+          <tr>
+            <td>Prize Distribution &amp; Closing</td>
+            <td><time datetime="2026-02-14">14 Feb 2026</time></td>
+            <td><time datetime="17:00">5:00 PM</time></td>
+            <td>Main Auditorium</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="registration">
+      <h2>Registration Form</h2>
+
+      <form action="#" method="post">
+        <div class="form-grid">
+          <p class="form-row">
+            <label for="fullname">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Kunal Sharma" required />
+          </p>
+
+          <p class="form-row">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </p>
+
+          <p class="form-row">
+            <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number"
+              required />
+          </p>
+
+          <fieldset class="form-row">
+            <legend>Gender</legend>
+            <label><input type="radio" name="gender" value="male" /> Male</label>
+            <label><input type="radio" name="gender" value="female" /> Female</label>
+            <label><input type="radio" name="gender" value="other" /> Other</label>
+          </fieldset>
+
+          <p class="form-row">
+            <label for="course">Course / Department <span aria-hidden="true">*</span></label>
+            <select id="course" name="course" required>
+              <option value="">— Select your course —</option>
+              <option value="cse">B.Tech — Computer Science</option>
+              <option value="ece">B.Tech — Electronics &amp; Communication</option>
+              <option value="mech">B.Tech — Mechanical</option>
+              <option value="civil">B.Tech — Civil</option>
+              <option value="bca">BCA</option>
+              <option value="mca">MCA</option>
+              <option value="mba">MBA</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p class="form-row">
+            <label for="event">Event Selection <span aria-hidden="true">*</span></label>
+            <select id="event" name="event" required>
+              <option value="">— Select an event —</option>
+              <option value="hackathon">Hackathon — CodeStorm</option>
+              <option value="paper">Technical Paper Presentation</option>
+              <option value="robotics">Robotics &amp; Drone Workshop</option>
+              <option value="design">Web &amp; App Design Contest</option>
+              <option value="dance">Group Dance</option>
+              <option value="bands">Battle of Bands</option>
+              <option value="gaming">Gaming Arena</option>
+            </select>
+          </p>
+
+          <p class="form-row full">
+            <label for="message">Message / Comments</label>
+            <textarea id="message" name="message" rows="4"
+              placeholder="Any questions or special requirements…"></textarea>
+          </p>
+        </div>
+
+        <div class="buttons">
+          <button type="submit">Submit Registration</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      <strong>TechnoVerse 2026</strong> · Sunrise Institute of Technology<br />
+      Registration desk: studentactivity@sunriseit.edu · +91 98765 43210
+    </p>
+    <p>&copy; 2026 Student Activity Council. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
